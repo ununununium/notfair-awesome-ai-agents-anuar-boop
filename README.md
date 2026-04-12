@@ -115,6 +115,7 @@ AI agents are autonomous or semi-autonomous systems powered by large language mo
 - [Bolt.new](https://bolt.new/) - Browser-based AI agent that scaffolds, edits, and deploys full-stack apps.
 - [Cline](https://github.com/cline/cline) - Autonomous coding agent in VS Code with ability to create/edit files and run commands.
 - [Continue](https://github.com/continuedev/continue) - Open-source AI code assistant IDE extension with agent capabilities.
+- [toprank](https://github.com/nowork-studio/toprank) - Open-source Claude Code plugin with 9 SEO and Google Ads skills for audit automation, schema markup, bid updates, and CMS publishing from the terminal.
 - [Windsurf](https://codeium.com/windsurf) - Agentic IDE by Codeium with Cascade flows for multi-file editing.
 - [Codex CLI](https://github.com/openai/codex) - OpenAI's terminal-based coding agent powered by codex models.
 - [Sweep](https://github.com/sweepai/sweep) - AI-powered junior developer that handles GitHub issues and PRs.
