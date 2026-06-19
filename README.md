@@ -108,6 +108,7 @@ AI agents are autonomous or semi-autonomous systems powered by large language mo
 *AI agents that write, edit, debug, and manage code.*
 
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) - Anthropic's agentic coding tool that operates directly in the terminal.
+- [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, Google Ads, and Meta Ads, connecting to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [Cursor](https://cursor.sh/) - AI-first code editor built on VS Code with integrated agent capabilities.
 - [GitHub Copilot](https://github.com/features/copilot) - AI pair programmer with agent mode for autonomous code generation.
 - [Aider](https://github.com/paul-gauthier/aider) - AI pair programming in your terminal — edit code with GPT and Claude.
